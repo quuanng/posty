@@ -1,7 +1,7 @@
 {
 "sources": {
 "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": {
-"etag": "\"a98b2780b8e2af51c87786a9175dcc07957600fbc6dbe4a420dce62c10b11f27\"",
+"etag": "\"671da4e573b7343d53425986c621ad6dbb510af48788b558bf01198e7078454d\"",
 "seen": [
 "000d33ac-e9e5-467f-bca9-5f233205ca83",
 "003e50e1-99c5-4dd0-abb1-52f05c2f640a",
@@ -112,6 +112,7 @@
 "1099db4b-84db-44c0-abbd-4f3675aaf6e0",
 "10af6a66-8225-476b-a6ae-500925e3e838",
 "10c72e68-a2b9-4a9a-9ec6-f4a30060d277",
+"10d7abf4-c261-40b5-b8ed-9b5fca7435cd",
 "10eb3ac4-0a87-4e8b-ba4d-5cc363d3d846",
 "11062ea1-3848-48c8-9f5c-dca8a645a06e",
 "111a5ae2-cb1d-4c0a-9713-cddf5bff9aec",
@@ -477,6 +478,7 @@
 "4a098ba2-02ea-4b14-babc-3e128389bce8",
 "4a439ec1-a49b-456f-b535-4f38a2356cf0",
 "4a4636b1-43e0-4545-81ab-f22f56acf17c",
+"4a62e5ed-957f-47c6-82d1-c8b16ef458ad",
 "4a878341-b59a-4f01-ae88-94e135bfd7af",
 "4a9c560a-71b3-4d43-9fa2-b6bac7524628",
 "4aa5ff6c-d23c-49b8-aedf-aa25129c2d22",
@@ -705,6 +707,7 @@
 "6d3f5916-cf7c-49e6-a3dc-a48791bec4fd",
 "6d46bd97-4280-40ca-bd51-3faa2b539b99",
 "6d5015af-faac-4bea-9f05-f7226b20c046",
+"6d8b9ac1-5223-4135-bdb4-8a08d699aa00",
 "6e0c2b7f-c812-48b8-9ccc-a65247a48284",
 "6e6e8a0d-abd2-4f63-a9c0-d64af46f366d",
 "6ea63dd4-4190-48d9-ae8a-c266e90f3449",
@@ -869,6 +872,7 @@
 "89aab6f6-0767-46c0-8f86-0a7371d9d180",
 "89b064ae-3cc1-4729-a0b8-fcf1d67b3418",
 "89b632ca-025b-4c90-b519-c1352a3b37ca",
+"8a4958f8-39fa-460d-aee3-431f86156db1",
 "8a4e9608-ce8b-49b7-8abf-67ae536f0ded",
 "8a924ee7-0fe1-4b54-b6ad-a4130a1cf787",
 "8a9e6891-293e-40a9-b0cc-86a38defec9c",
@@ -1196,6 +1200,7 @@
 "be146f78-4172-4dbd-9839-b35a87ef06be",
 "be25948f-3dbe-43b8-8b4b-424a01d9b356",
 "be409c15-d7f8-4de9-a9eb-56f6fd1af705",
+"be4234b3-9857-49bd-957f-8dbf4ba0ee68",
 "be4332c5-d83a-4a08-8665-0ca7425c43ad",
 "be6ad631-0dc1-427c-aaf1-88f8916fd4e9",
 "be8d5807-1506-4439-94ef-cbbc4820f02b",
@@ -1584,6 +1589,7 @@
 "f9ce3f9e-998b-4125-ae37-96cbe3936033",
 "f9d3638e-909b-4e1a-aac8-bf96a6846a05",
 "f9d36ef7-8b25-4124-a93e-859b264cd811",
+"f9d7fa44-35cd-4fdf-bec6-b2bcb6eae18d",
 "f9f2c39b-cbd9-4654-bfd9-2ff0ac221771",
 "fa2cd117-f8f4-4f40-bb10-fb0561ef0154",
 "faa8ced0-db83-4724-94e6-3b1f665c56bf",
