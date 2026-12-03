@@ -1,7 +1,7 @@
 {
 "sources": {
 "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": {
-"etag": "\"76d0ba73e9e668d10eec86e21132cb96f2b12a6a7ccbd8be51fd0e5b571b2e1c\"",
+"etag": "\"849d2d77ae1680056f9259dcd4e2a0ea47484d51401fe8850badb2bcbd8fc104\"",
 "seen": [
 "000d33ac-e9e5-467f-bca9-5f233205ca83",
 "003e50e1-99c5-4dd0-abb1-52f05c2f640a",
@@ -462,6 +462,7 @@
 "47cdb3e9-c70d-4703-8fc3-385bc01fe015",
 "47d45caa-b7cf-4f72-b59d-2b3c52395472",
 "47e607e8-bfa3-490f-9847-4eec64d1daf3",
+"47f4d842-bdf7-4093-a623-835fb32cc792",
 "47fc293a-86ff-4dfb-9ef9-71a0f154f798",
 "481eb95e-5dc9-457f-b7da-3e70d0311dd1",
 "482492ee-a5b2-4831-a3e9-65a37b6c1a46",
@@ -549,6 +550,7 @@
 "54dd4a2d-1c29-46fc-abe9-339b86237bc5",
 "54de568b-e42f-497c-b9c2-77927e5e338f",
 "550703d5-4325-4941-864f-5e518447d573",
+"5524e1b5-0e5b-40a8-bbfb-ffa35353377b",
 "555a6f45-0d0f-46e0-a4a3-d09256541f1c",
 "55628d30-a337-40eb-9aa0-d4fe2dc1d4ff",
 "5563d9cd-597b-4688-8d72-017b1ac8d409",
@@ -787,6 +789,7 @@
 "7b0c7936-f5ca-4813-a556-483b1e6edbf0",
 "7b120476-ac1e-421a-ba10-52e699d61dde",
 "7b190fdf-cbaa-48da-afc3-bdbf0f06287d",
+"7bba44fc-29f8-4cbe-8b36-2735184c82cf",
 "7be3b067-334e-4e71-9af4-fa7933195bdb",
 "7c30ac3f-eb3a-4c49-9c54-db6d1ecfe33d",
 "7c3a4e38-9f60-4930-b927-0bca4f0e442f",
@@ -897,6 +900,7 @@
 "8cf12030-dee3-49e9-baaa-ea5dfb834537",
 "8d237a0d-045d-496c-8e1a-708b4d6c89a4",
 "8d448037-87b0-4c21-af3f-a774ae5fe5ce",
+"8d58c881-3408-4d29-9957-c02eb592a235",
 "8d781ddc-c921-4453-97e0-fa7e1cacf002",
 "8daf03b5-e8f4-406c-b376-92657de28640",
 "8e15af49-188a-4ef1-8b9f-b49ae39efded",
@@ -1080,6 +1084,7 @@
 "a9b5d6ff-de58-4d8a-8d1b-7fafcf154301",
 "a9c9cf9c-258b-4ff1-aef0-78b8aad48de7",
 "a9ca75b3-f5bc-4388-9e0b-da7e1c2d3638",
+"aa04f716-ba64-4c51-98d2-011762d2b46a",
 "aa09355f-3566-4fb8-9fd8-7969004f6cf8",
 "aa6b3f61-8852-49af-89cc-be95af37f033",
 "aa777b1a-9c23-48b4-8c56-23f0944caa64",
@@ -1639,7 +1644,7 @@
 ]
 },
 "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json": {
-"etag": "\"ece32bd5282dbc2314a81501f105f884bebe7142cb3dbe7111e8ee09967e2062\"",
+"etag": "\"483759b3a67a6fdfe6f6146ce49d666808896dda00e815c31e0408cbc01507e5\"",
 "seen": [
 "00541c11-5082-412d-b278-829473505007",
 "007dcff7-02c1-4bd8-bc8b-a194434974bc",
