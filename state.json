@@ -1,7 +1,7 @@
 {
 "sources": {
 "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": {
-"etag": "\"cf3ffef05f333104a47a4333b5e11e01ca9b6d517c2f87cefc9794835045ea80\"",
+"etag": "\"ce9bb7c684a32ba45eb551bce12f024c00ad00766e4ac36106fb113235df6e57\"",
 "seen": [
 "000d33ac-e9e5-467f-bca9-5f233205ca83",
 "003e50e1-99c5-4dd0-abb1-52f05c2f640a",
@@ -44,6 +44,7 @@
 "05dde452-e00b-4d52-bcf6-a81fc30f3ddb",
 "060bdac5-8e6c-447e-ae09-d04ae31a8b25",
 "06117524-06d7-43ef-9ecc-89fd1e7e9baf",
+"061220e7-e07e-45f6-bc4e-050062808254",
 "061b12f4-c554-4c79-a788-b4d8f4ba0880",
 "06372494-a064-40a7-8c24-9ac8b0c381ed",
 "0653c5fb-9673-4a73-9ace-50cb9ccf3243",
@@ -989,6 +990,7 @@
 "9502cca6-38fe-43ee-a34c-b224c1ed29b5",
 "9540c6d5-a3f9-44ef-bbc8-f2e6f966e07c",
 "95437628-8de3-4f6f-ba65-44f3b0ed0be8",
+"954f9373-fd46-49bf-abea-1414344ef13f",
 "956d7e6e-0435-403d-877c-4026d34ea7cc",
 "95a334fe-a4fa-4bb9-8388-e02bf718a1d7",
 "95f6ee82-d1a7-4d33-8f7d-6f060135baa6",
@@ -1167,6 +1169,7 @@
 "b0484564-9325-4e1a-a91d-2005a8c9bbfb",
 "b07e10e9-36f7-459e-aefc-6c0628655233",
 "b0a65ac1-33c7-4ae4-a6e5-f8891c8b8bb2",
+"b0b20f60-9759-4032-a983-b4a1caba9f3f",
 "b0ce7f24-559f-4b1c-bed2-b832cc9c2944",
 "b0f86d9b-4811-4e68-9189-0a319dc8b345",
 "b1426836-12a4-4ad5-8a7f-bea74b0446eb",
@@ -1581,6 +1584,7 @@
 "ee6ec003-29b0-4b45-84ff-f2bc079dd1cf",
 "ee9ecff7-1a10-4b66-ae21-f2afcc5ac4a0",
 "ef31b232-5a78-40fe-9d4a-b2cca861468f",
+"ef61d0e9-01f8-4c6d-a590-f6bac4200599",
 "ef6b7af1-f54f-482d-9423-b99fbbd1c3c7",
 "ef8bdc0e-a54e-411a-9367-999007481d55",
 "ef971fc9-99f7-453f-91a9-664481b3b831",
@@ -1651,6 +1655,7 @@
 "f95a9943-a08d-468f-9a14-13f5b26ac3e3",
 "f99113e1-f288-4983-b8bd-49e4b32664be",
 "f991c7b0-97df-4f9d-a32d-33542afe619f",
+"f9cb0c16-8499-49f3-9846-6dc6e996a4fc",
 "f9ce3f9e-998b-4125-ae37-96cbe3936033",
 "f9d3638e-909b-4e1a-aac8-bf96a6846a05",
 "f9d36ef7-8b25-4124-a93e-859b264cd811",
@@ -1692,7 +1697,7 @@
 ]
 },
 "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json": {
-"etag": "\"abd73f29e831022a32196438e22e1accba9cfead647c96439089ddb2a0813966\"",
+"etag": "\"62805cbcf7c4b5efe31d5b4e82ed1b59d19b3a239e83b3fbfdf68d6bd4f20a9b\"",
 "seen": [
 "00541c11-5082-412d-b278-829473505007",
 "007dcff7-02c1-4bd8-bc8b-a194434974bc",
