@@ -1,7 +1,7 @@
 {
 "sources": {
 "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": {
-"etag": "\"c4781763364e35944c9dd109268b35e4b7182494b2c2a9f1158a4affafcd5968\"",
+"etag": "\"f4b10f8166928b86b286a248e9b1ca78ce0fa8a17391c66a093c3235e924f245\"",
 "seen": [
 "000a3aae-8aed-4224-9d84-d8e642e92b34",
 "000d33ac-e9e5-467f-bca9-5f233205ca83",
@@ -755,6 +755,7 @@
 "64e1919d-6c6d-43fa-a3ee-0f0579a5f5d2",
 "64e920f9-c6b0-4b3e-a080-c6b09813effc",
 "64f0c82b-f660-4b18-87f3-9dcbb33d8a48",
+"64fc9e4f-45be-4e8b-96fc-534ec549c7dd",
 "651cb369-091d-4f2a-a756-11b5f0d2cf24",
 "652f3077-6f25-4999-8c39-03aeffa12c53",
 "6575060e-aaff-40ad-933f-71de9e71e926",
@@ -1066,6 +1067,7 @@
 "8f397971-6580-432d-bfe7-66915ee279a4",
 "8f47d73c-faa0-4332-89e2-eebc74191786",
 "8f78f43d-e745-4a7b-aca5-fe0f018b98aa",
+"8f7a152e-df8a-4c50-b1b2-54907d40b0ee",
 "8f97ff87-45cb-4571-a5ab-4d2e77cd0600",
 "8fa89537-d305-4785-b78d-905385cdc625",
 "8fb17759-1a28-45b3-b121-6e6307c1666c",
@@ -1458,6 +1460,7 @@
 "c3c93546-bbf2-43f9-ba0a-0dab4d0b469a",
 "c454abc2-a511-45d0-87e5-5aad1b28f7d5",
 "c4962657-fd94-4f66-91cf-5669446b920d",
+"c4a06386-3bb3-43fb-9952-3b64ef117cc6",
 "c4b138b8-9498-46f6-9af1-0a9533337ad6",
 "c4b320e0-8093-49ca-a4aa-90f0bb9cb4f7",
 "c4b8e999-c6d3-421e-922b-8cdd5da12a7d",
@@ -1602,6 +1605,7 @@
 "d74a8f1e-37e1-4db6-b4bc-ed33d69d7ea3",
 "d7811a02-7fd5-4ed0-a32a-d9a4ec9a068f",
 "d78d4f73-42d4-4617-9887-fb4544ccf0df",
+"d7921e2b-0c8a-4d12-8423-ca53451054b6",
 "d7f013fa-b28d-47cf-9489-7aa4ba9828a1",
 "d852e2be-c244-4a6b-993b-affc40e36ccb",
 "d870bf46-b550-4296-97f7-f1c6388a3ad4",
@@ -1852,6 +1856,7 @@
 "f65fae53-12fa-41c7-8b16-6ac0f05a0256",
 "f6983ddf-02f7-4973-ba32-f5ca9ec6ba43",
 "f6a2b87f-8d79-42e5-b672-1818e34256c5",
+"f6d3db40-4cc1-4bf9-b809-a3cc4fa9660b",
 "f7015ad1-d3cf-45a2-ae0f-87c97d1f7db9",
 "f7300419-4cb7-4b86-bb44-cac2e3d6a836",
 "f7ab51e5-51b0-4110-bafa-eedb30aa6138",
@@ -1919,7 +1924,7 @@
 ]
 },
 "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json": {
-"etag": "\"8c783ef49effa408f884d4b26d06ff4f2bb241b4c857679a650d144863832c84\"",
+"etag": "\"db025eedb284e2f81894c8b2d1a64324a1f52dd1c1b6ff89dd719b01871da509\"",
 "seen": [
 "00541c11-5082-412d-b278-829473505007",
 "007dcff7-02c1-4bd8-bc8b-a194434974bc",
@@ -2315,6 +2320,7 @@
 "886faca9-b8b0-40ae-b0a0-e4cd84789f54",
 "89106bcb-16f3-478d-bb3f-866e6814415d",
 "89717400-09b8-4fd3-b0c5-1bbb1df0f58b",
+"8a05a2a2-8257-405e-b7d8-99b6b13eb75c",
 "8a45df0f-a34d-4f7f-8489-65afb38cd04e",
 "8acaba1b-7236-409b-b936-aa2cfe23469a",
 "8b086459-985c-4225-b509-facb2dce5e94",
