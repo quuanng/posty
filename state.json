@@ -1,7 +1,7 @@
 {
 "sources": {
 "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": {
-"etag": "\"6f6ef96ce224c4fd4c57c858937030018355b79f5d05ffcd72cbf63a9b6277b1\"",
+"etag": "\"7b3e38c261a34e9f219f8822dba40ba5654faac6c02aa68ef08bb73e9d103739\"",
 "seen": [
 "000a3aae-8aed-4224-9d84-d8e642e92b34",
 "000d33ac-e9e5-467f-bca9-5f233205ca83",
@@ -2054,7 +2054,7 @@
 ]
 },
 "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json": {
-"etag": "\"5d8e9d7e7a7592be0479463cf57ee42ba5edcd45a874eea3119b2b58622839ad\"",
+"etag": "\"31b3365161952ad5a315414e3a7e482176a6944d3e2e64cecd1c99796283ba23\"",
 "seen": [
 "00541c11-5082-412d-b278-829473505007",
 "007dcff7-02c1-4bd8-bc8b-a194434974bc",
