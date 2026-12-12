@@ -1,7 +1,7 @@
 {
 "sources": {
 "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": {
-"etag": "\"e6a2e208fcc599c421e1b10080e33b7268ede17f72fa84e21cb150120ea6e994\"",
+"etag": "\"acad5679fc3f33e0028579a81db8fed6156e016a68ca29067f83eca2a2a1af60\"",
 "seen": [
 "000a3aae-8aed-4224-9d84-d8e642e92b34",
 "000d33ac-e9e5-467f-bca9-5f233205ca83",
@@ -414,6 +414,7 @@
 "3269a8e7-99ce-41bb-bffb-4015d4310f95",
 "327ef407-1cb2-4fbb-a587-71620d7f4924",
 "328d4568-bcae-457f-96e8-ea5e59164c08",
+"3309f630-f2fa-4dc7-a6dd-a0372d81cdb9",
 "331732d6-2320-4e49-9426-29401912aba0",
 "33365070-1b3c-4991-85fb-04e2cdc26de7",
 "333dfeee-4910-4927-83e1-02d4fc01f56a",
@@ -1122,6 +1123,7 @@
 "8ba99fbd-63b7-40d0-a543-94677e208bdd",
 "8bb802b3-ceac-4daf-a348-11eee82a75ff",
 "8bef8833-ee66-4207-8b89-73a952f5d553",
+"8c031ce3-5d35-4d85-8a0f-2238f34fd2b8",
 "8c0bbf30-cc5d-4444-80ab-18c049d9e4dc",
 "8c2d4fa4-d2b6-4ca2-bf92-4bbd38e700d1",
 "8c36b3e9-bb7e-465c-8e59-8add0c4ab3da",
@@ -1352,8 +1354,10 @@
 "a75a8632-28d8-4ce0-827f-c75ecb99f4c9",
 "a76e7223-bb98-4ed6-af28-3ae42d23856a",
 "a8192ed5-e5e9-415e-a09c-8bbc96ebe4bd",
+"a82291b6-25d8-4b60-a8c6-3b53f59eb558",
 "a83008e3-bd87-4c41-92f2-3a50d3b0bcfc",
 "a8540a76-75da-4ebe-9e00-0e8eefa3b9cf",
+"a8b66e6f-44df-4b43-98a6-2af923afb717",
 "a8bf103a-59db-46dd-90f4-bc7bbc2686d2",
 "a8cb5ac6-a7fe-44a7-80a9-e11ab5ca605a",
 "a9b5d6ff-de58-4d8a-8d1b-7fafcf154301",
@@ -2093,7 +2097,7 @@
 ]
 },
 "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json": {
-"etag": "\"c2ae32537b80d483f0598b939e0a34ee4045d197a692ca4cd98259259377d2af\"",
+"etag": "\"f0808664ae78204a38e01412a6a1ad47fad85240d364ef78650559e45c8d366d\"",
 "seen": [
 "00541c11-5082-412d-b278-829473505007",
 "007dcff7-02c1-4bd8-bc8b-a194434974bc",
@@ -2350,6 +2354,7 @@
 "5969c173-e51a-4608-955f-b01f3460d970",
 "59a886ad-4c32-4aba-aa35-9019241016e9",
 "59ab30d4-aa03-4792-91e7-fae29394a4ed",
+"59c0aef8-33e8-4682-8905-508f98a1e1cf",
 "59e57060-acc2-48f1-a1bc-0a6da8d4bf2f",
 "5a23ef81-7989-49d3-8bf1-b6d7d3ec668a",
 "5a59f0ee-1571-4abb-9f4a-04fb4914313a",
@@ -2705,6 +2710,7 @@
 "d1ff3811-40e9-4c27-bea2-4157e6878b14",
 "d202058a-5fc5-4367-a227-1ac6460a5269",
 "d214353d-3393-460d-802e-6966a8fbac28",
+"d32f26d3-d5b3-4f75-9cb2-9e1885d4bdec",
 "d3e151bd-6a45-440f-837d-4292a0b202cb",
 "d4136527-95f3-42f5-beaf-aaf2f8948265",
 "d44746d7-c177-4559-9ee3-2777ba0c3986",
