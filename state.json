@@ -2477,12 +2477,13 @@
 ]
 },
 "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json": {
-"etag": "\"396a3b4cbb5bb6722417fe2f8e0c916f83b6910cf9fd54a9f223a082abd237da\"",
+"etag": "\"00100c39241103c6cf339cc8cbdfd22bd4eb73d623c7ac7a7b093cf9a1fe19c2\"",
 "seen": [
 "00541c11-5082-412d-b278-829473505007",
 "007dcff7-02c1-4bd8-bc8b-a194434974bc",
 "00b39a87-5df5-487a-9cbd-e3260c8ae36a",
 "00bf55d7-0603-40f1-a5fb-4e1cfc96754a",
+"00f745db-8d23-438c-9a96-300500538297",
 "013eacd9-f9c6-486a-9f00-5b8a9b46db9b",
 "016eae38-5090-4e92-950b-163438ec3391",
 "01d6f284-838b-4e6b-9d48-1049f46ba65b",
@@ -3012,6 +3013,7 @@
 "a3c08b27-b3c5-48e9-bcfa-73d319e979a0",
 "a509cc99-b862-4bd9-8c30-49393b371170",
 "a51fd528-2971-4d22-9b34-736913586603",
+"a53a0a6c-340c-4412-b269-dfcc7d3edae2",
 "a5b0c457-adcc-42d8-8b16-785d591a20d3",
 "a5f953d4-6f48-46be-b3ba-cc24b0333e17",
 "a73effc8-ea47-4d06-800f-60c54217647b",
