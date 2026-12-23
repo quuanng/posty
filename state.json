@@ -1,7 +1,7 @@
 {
 "sources": {
 "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": {
-"etag": "\"147562ac588dcf871abff3261e30d6e1c8cc981c40737e51b37e6d9dd6341b7f\"",
+"etag": "\"0609c66721ea728fcab585bbde86fdf5772e767af97a6d713fe9d4b7eea26bf6\"",
 "seen": [
 "000a3aae-8aed-4224-9d84-d8e642e92b34",
 "000d33ac-e9e5-467f-bca9-5f233205ca83",
@@ -27,6 +27,7 @@
 "01f4faa0-ba47-4aa4-a53b-ce563d56c618",
 "01fb0906-c350-482e-85ac-e0dc2c16dab9",
 "0202748c-c745-4e92-8873-dc9b1b466891",
+"02199b52-2244-4984-99a7-6c52a7bae5c3",
 "026e14ea-24a4-4452-8ecd-d51f7622df1b",
 "02780f68-02f8-4700-b1ab-46a3a5711c4e",
 "02949bdd-a9da-44b8-9c23-836dbfc84187",
@@ -152,6 +153,7 @@
 "0ed9b14b-d946-40fe-926b-ff516bc4841d",
 "0f21ae80-cd28-4919-8159-2be5676b0c40",
 "0f58df99-f546-4b97-831d-6ddad09b6821",
+"0f5e376c-ff1e-4488-b82a-9b1f4bcf8727",
 "0f71552f-e4ed-419c-b53b-7f05cfde40df",
 "0f772ef3-bf68-469c-8f4e-85239e83014d",
 "0f917758-1fe5-43b0-9b33-f121566196ba",
@@ -782,6 +784,7 @@
 "4e5f22da-1551-4dbf-a079-0c987a791f0d",
 "4e617c54-d8d6-419c-8227-7acd67ed01b7",
 "4eb36614-cd25-4f4c-bbb2-85938a58e715",
+"4ef5dfb0-d8f5-42fd-ad59-9dc26d895627",
 "4f01b4cb-bec6-4a9c-a5d4-b1585f100e04",
 "4f0257bc-0588-4ab9-b230-b1111acb93ed",
 "4f4c81e3-a2cb-4366-9461-dbdbe0d9527b",
@@ -1273,6 +1276,7 @@
 "82185a0f-af48-47f8-a2bc-af676ba67dc3",
 "824818a5-4410-4f46-b9e2-5c1ac74ea90c",
 "8255a98d-744a-4c7a-8b06-3b5a4efb25ac",
+"8257cf1b-2473-42ee-aa5b-dfa758cf818d",
 "828a4dbb-5797-4e1f-8b81-d5f469169768",
 "8297e0c6-6043-4aec-9bde-190b6d01bcae",
 "82acafcd-20ce-4601-8a04-ab8517a52d71",
@@ -2572,7 +2576,7 @@
 ]
 },
 "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json": {
-"etag": "\"41d8c87435b507363ab983383a3017eafd9e16ada4f37ce9ba50736ea43f9775\"",
+"etag": "\"0f49041ccddad1015c02e20d251ad882b31b7a2909cf5a8ef55b73bc1d07de5f\"",
 "seen": [
 "00541c11-5082-412d-b278-829473505007",
 "007dcff7-02c1-4bd8-bc8b-a194434974bc",
@@ -2681,6 +2685,7 @@
 "2047add8-0850-4f6e-bb86-db34ceba6343",
 "2085ccad-8d75-4447-984d-d190fde07eb0",
 "20eef2b5-2b76-436c-be94-9a14b28c9a90",
+"21513e3f-678b-43e5-bd4e-39383e77b871",
 "21a82919-8b5c-46bd-8fbf-7f6145b77c01",
 "225c22df-3a83-4e1c-b45a-267e63f7f51c",
 "22a0a05d-ff1a-4abe-a1be-ef55d7b01fa9",
@@ -3163,6 +3168,7 @@
 "b4c2db2d-3859-453b-823e-8dc517020ce3",
 "b563ac98-24c2-4f6d-b815-032c2d78ba6e",
 "b5d78578-847e-43f2-9ade-3b44ae95b38b",
+"b5ee9f15-8ce7-4778-87fd-0e91c41303a1",
 "b5fdc0e5-279d-4f4c-a8c9-a6f67e50ca90",
 "b6726dc7-340b-4cf0-a326-13ab7d9f331d",
 "b6f8c62c-4d2c-44f5-8147-cca845fe05d3",
@@ -3246,6 +3252,7 @@
 "ceafe55a-b038-4f84-97a8-40d747032438",
 "cf4cba73-7c46-4e33-b2b5-577a767b16c3",
 "cfa9e9a7-7d54-4f72-ab81-1485d300ae55",
+"cfc6f441-d93a-423b-bf14-b3f6c86a7d95",
 "d08ceabe-f3ba-46d0-ac76-e4809c9fe1e9",
 "d08ff05d-2f93-43d0-9be9-3828ab60c15b",
 "d0ffdbce-6964-4f14-9040-25a5e9369505",
