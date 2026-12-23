@@ -2583,7 +2583,7 @@
 ]
 },
 "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json": {
-"etag": "\"38d2948e278dfadb1aa94aa8b82bdee95efd0cc32b7641135f58b502a3ae763e\"",
+"etag": "\"42b16e25502e0c2f128c119c93aec8f95baabefca712712fc54ce50783a72ad0\"",
 "seen": [
 "00541c11-5082-412d-b278-829473505007",
 "007dcff7-02c1-4bd8-bc8b-a194434974bc",
@@ -3346,6 +3346,7 @@
 "e794c4ea-160b-4797-b9b5-fb899b4763bc",
 "e7a56e11-48f5-48b2-bcd3-6df311579665",
 "e7be217f-fe8f-47ee-a0f5-bb01d5ad5782",
+"e80e6f22-7750-46f3-b9ac-e060d2647519",
 "e8190c98-a39a-44ab-9105-3baf68033a2b",
 "e83ea8a4-83fe-416d-b480-6e3a3a18cac3",
 "e87d4d35-8711-4f5c-94b9-e178e3f99ce8",
@@ -3417,6 +3418,7 @@
 "fea483f4-4b2e-47b6-b433-422b7fc06a60",
 "ff28280e-f670-4bb7-94f3-f7a0238e6a38",
 "ff4139c4-0cba-4e64-9000-9503b26bd436",
+"ff8a0e8f-352d-4cc4-938c-b9973e245bef",
 "ffc94456-120a-4981-98f6-fd27310a65f6"
 ]
 }
