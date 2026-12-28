@@ -1,7 +1,7 @@
 {
 "sources": {
 "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": {
-"etag": "\"d2a5d4e03dc0f063fcde0dbd498a54fa0ceb4c9a7e8ddc81b1b5cf20e4c8c18a\"",
+"etag": "\"1090e9d85e08ecc999928fc472d6a26051a7ed009f6896070016628b3c89f4b2\"",
 "seen": [
 "000a3aae-8aed-4224-9d84-d8e642e92b34",
 "000d33ac-e9e5-467f-bca9-5f233205ca83",
@@ -157,6 +157,7 @@
 "0d521e66-d314-45cc-81c2-a270c2d8f818",
 "0d7de9f1-ab29-4d17-998f-41d56c74b639",
 "0d8c708b-71a8-4682-8683-b4a31c7cf0c0",
+"0d9ccc1c-c768-41f1-bd2e-0198ea98afd5",
 "0db6461d-a93a-445c-a639-7522e06981f8",
 "0db792e0-4b7b-4be2-b4eb-3c1b4c22a7c8",
 "0df6ecc9-530f-46d9-aa92-5271e6287412",
@@ -903,6 +904,7 @@
 "504498f0-35f9-4930-aa84-f09741c589ec",
 "508fc924-1d5c-4bc7-a1a6-9af031033913",
 "5095e289-cd51-40ec-a6d3-6dcdd0079bbf",
+"50ac592a-c742-4a9f-b98a-cdae892bdfd4",
 "50c14a6a-77e0-4a0b-b4e2-55437b8bc32b",
 "50d57005-a641-4086-83a9-eb863993571d",
 "50ffe965-96b7-4a4c-b170-a66ceb47abda",
@@ -1148,6 +1150,7 @@
 "680cbf01-1662-4204-9638-55b49e07da7c",
 "6822cd35-a12b-41da-aafb-4ccefbc2ffab",
 "682ee0ff-563a-4a3e-a22d-5e46b0a1bc05",
+"684008ee-42e6-4a7f-b309-7ca7378bbcfd",
 "68688728-c254-4961-b5ba-f479aace81a0",
 "688323ab-1780-40c6-9d48-6c0f34aad34d",
 "68916cbe-97cc-414d-8732-d68540a99d35",
@@ -2113,6 +2116,7 @@
 "bebe39ec-51e4-49ac-8140-30e86577ef9c",
 "bec460bb-74bb-4a0f-a035-853346d87ab1",
 "bee8e5de-03d0-4cf7-9457-e9ec51642c89",
+"bef58391-ff8d-4a0b-98f8-8f1d717b2e3b",
 "bf045bbb-19b5-4bf0-a8de-2d2a06103832",
 "bf1ec0ef-494e-419c-abea-be20337732b0",
 "bf36b43d-bda0-4f54-846e-46777f3e9fe7",
@@ -2561,6 +2565,7 @@
 "e56c16ed-c43f-4794-87be-c60acdfe34c2",
 "e56fc6cf-2283-4163-bd37-3a76a7894bb5",
 "e575bfa5-7d0b-442d-9faf-8f9c5c8cdc1a",
+"e57d306c-dfd6-49d7-8ef0-702733d06526",
 "e58b2d10-3f41-485d-99f7-465da01af38c",
 "e58f8fc8-e366-46be-974e-5ba7ca773af2",
 "e594a935-587e-4202-ab30-9e3057cbd9c8",
@@ -2880,7 +2885,7 @@
 ]
 },
 "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json": {
-"etag": "\"e56ec84bf25316d216244c4313ffba334d52103f3f86dd55e91d0007088d9e17\"",
+"etag": "\"e0fc0ee9e35cc4629e5142f7029c822c74d78bc58d73dcf4d50cb66638297f5a\"",
 "seen": [
 "00541c11-5082-412d-b278-829473505007",
 "007dcff7-02c1-4bd8-bc8b-a194434974bc",
