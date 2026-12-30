@@ -1,7 +1,7 @@
 {
 "sources": {
 "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": {
-"etag": "\"686ce3b82cbe2a6d31076a65048eb7ed23329b333815fb8fa62e093019fc2d2d\"",
+"etag": "\"309380bc1253069f77cbb2fd12207f48953e6aee3acf5d7c055f85f491d6501a\"",
 "seen": [
 "000a3aae-8aed-4224-9d84-d8e642e92b34",
 "000d33ac-e9e5-467f-bca9-5f233205ca83",
@@ -2600,6 +2600,7 @@
 "e2c45910-9670-4755-a59f-d9754691aba3",
 "e2ca2135-6d8b-40f8-bf39-defba60718e1",
 "e2fdc0a7-8838-42cf-98a0-f9ae2b5ba71f",
+"e300dd9c-1434-4007-b322-934f07a02c28",
 "e32e0b55-713a-4c0e-adf6-e155cb7f665a",
 "e39b65c6-89d7-4783-9f46-13c1a257cdf4",
 "e3ae2f5c-abab-485f-b806-ef189133daf4",
